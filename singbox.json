@@ -1,8 +1,8 @@
 {
+    "$schema": "https://sing-box.sagernet.org/schema.json",
     "log": {
         "level": "warn",
-        "output": "box.log",
-        "timestamp": true
+        "output": "box.log"
     },
     "dns": {
         "servers": [
@@ -28,11 +28,12 @@
                 "tag": "dns-google",
                 "type": "tls",
                 "server": "8.8.8.8",
+                "server_port": 853,
                 "detour": "select"
             },
             {
-                "type": "fakeip",
                 "tag": "dns-fakeip",
+                "type": "fakeip",
                 "inet4_range": "198.18.0.0/15",
                 "inet6_range": "fc00::/18"
             }
@@ -40,6 +41,7 @@
         "rules": [
             {
                 "rule_set": "gov-ru",
+                "action": "route",
                 "server": "dns-local"
             },
             {
@@ -47,7 +49,8 @@
                     "A",
                     "AAAA"
                 ],
-                "server": "fakeip"
+                "action": "route",
+                "server": "dns-fakeip"
             }
         ],
         "final": "dns-remote",
@@ -72,8 +75,7 @@
             "tag": "tun-in",
             "address": "192.168.7.1/28",
             "auto_route": true,
-            "strict_route": true,
-            "stack": "gvisor"
+            "strict_route": true
         }
     ],
     "route": {
@@ -87,31 +89,35 @@
             },
             {
                 "ip_is_private": true,
+                "action": "route",
                 "outbound": "direct"
             },
             {
-                "domain_suffix": ".ru",
+                "domain_suffix": [
+                    ".ru"
+                ],
+                "action": "route",
                 "outbound": "direct"
             },
             {
                 "rule_set": "gov-ru",
                 "action": "resolve",
-                "server": "dns-direct"
+                "server": "dns-local"
             },
             {
                 "rule_set": "geosite-yandex",
                 "action": "resolve",
-                "server": "dns-direct"
+                "server": "dns-local"
             },
             {
                 "rule_set": "geosite-vk",
                 "action": "resolve",
-                "server": "dns-direct"
+                "server": "dns-local"
             },
             {
                 "rule_set": "geosite-mailru",
                 "action": "resolve",
-                "server": "dns-direct"
+                "server": "dns-local"
             },
             {
                 "action": "resolve",
@@ -119,22 +125,27 @@
             },
             {
                 "rule_set": "gov-ru",
+                "action": "route",
                 "outbound": "direct"
             },
             {
                 "rule_set": "geosite-yandex",
+                "action": "route",
                 "outbound": "direct"
             },
             {
                 "rule_set": "geosite-vk",
+                "action": "route",
                 "outbound": "direct"
             },
             {
                 "rule_set": "geosite-mailru",
+                "action": "route",
                 "outbound": "direct"
             },
             {
                 "rule_set": "geoip-ru",
+                "action": "route",
                 "outbound": "direct"
             }
         ],
@@ -147,36 +158,36 @@
                 "type": "remote",
                 "tag": "gov-ru",
                 "format": "binary",
-                "url": "https://github.com/SagerNet/sing-geosite/raw/rule-set/geosite-category-gov-ru.srs",
-                "update_interval": "168h0m0s"
+                "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-gov-ru.srs",
+                "update_interval": "168h"
             },
             {
                 "type": "remote",
                 "tag": "geosite-yandex",
                 "format": "binary",
                 "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-yandex.srs",
-                "update_interval": "168h0m0s"
+                "update_interval": "168h"
             },
             {
                 "type": "remote",
                 "tag": "geosite-vk",
                 "format": "binary",
                 "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-vk.srs",
-                "update_interval": "24h0m0s"
+                "update_interval": "24h"
             },
             {
                 "type": "remote",
                 "tag": "geosite-mailru",
                 "format": "binary",
                 "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-mailru.srs",
-                "update_interval": "24h0m0s"
+                "update_interval": "24h"
             },
             {
                 "type": "remote",
                 "tag": "geoip-ru",
                 "format": "binary",
                 "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-ru.srs",
-                "update_interval": "24h0m0s"
+                "update_interval": "24h"
             }
         ],
         "final": "select"
