@@ -1,24 +1,34 @@
-vless://34d9b8a7-cb23-4f56-840f-c84f908ddaa9@187.55.160.9:443?type=grpc&security=tls&sni=alder-fen.cdn.cachefleet.com&fp=qq&serviceName=lqf494l6wg00q71y#🇧🇷 Brazil (Unknown) 826.3064232534222 152
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%2Cjp#🇺🇸 United States (Unknown) 418.537226066238 619
-hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.78.207:443?insecure=1&sni=13.212.78.207#🇸🇬 Singapore (Amazon.com) 414.5082489477417 471
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252cjp#🇺🇸 United States (Unknown) 368.55939308714585 600
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com&alpn=h3&insecure=1#🇺🇸 United States (Unknown) 364.05801284238726 594
-vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@109.66.98.170:443?fp=firefox&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&security=reality&serviceName=a3bc68a87656&sid=ed2826587d6cd9a7&sni=bcfac2g.pl4.hopnode.icu&type=grpc#🇮🇱 Israel (Bezeq) 356.9392717106949 4771
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%252cjp#🇺🇸 United States (Unknown) 301.4182139730058 592
-vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@103.137.212.6:80?&security=false&fp=chrome&type=ws&headerType=none&host=103.137.212.6&path=%2Fplatform102#🇯🇵 Japan (rainbow) 280.1678078555853 660
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@172.66.0.1:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 134.13904084658347 6688
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@172.67.156.116:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 99.02006767704641 1841
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@188.114.96.3:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 91.34234718738537 5785
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@104.21.7.133:80?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=none#❓ Undefined (geoip miss) 48.92012644822426 6331
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@104.21.71.249:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 46.8765034640549 6966
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@104.21.0.1:80?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=none#❓ Undefined (geoip miss) 35.592044793579454 4886
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@172.64.229.21:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 33.286218552350746 7510
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@104.25.0.1:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls#❓ Undefined (geoip miss) 0.0 537
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@104.27.0.1:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls#❓ Undefined (geoip miss) 0.0 592
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@172.67.190.164:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls&fp=chrome#❓ Undefined (geoip miss) 0.0 798
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@104.16.6.70:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls#❓ Undefined (geoip miss) 0.0 918
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@104.18.42.163:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls&fp=chrome#❓ Undefined (geoip miss) 0.0 1041
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@188.114.99.137:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls&fp=chrome#❓ Undefined (geoip miss) 0.0 1132
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@172.66.0.1:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls#❓ Undefined (geoip miss) 0.0 1448
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@172.64.145.93:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls#❓ Undefined (geoip miss) 0.0 2072
-vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@104.21.7.133:80?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=104.21.7.133#❓ Undefined (geoip miss) 0.0 6605
+vless://eb49d7c0-b97f-470a-86eb-323587467980@109.66.98.237:25336?encryption=none&security=reality&sni=cdn-us.floweb.club&fp=firefox&pbk=thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0&sid=d5f229ca5b84385c&type=grpc&authority=&serviceName=assets&mode=gun#🇮🇱 Israel (Bezeq) 859.4636462455339 364
+vmess://7d42ddac-ec7c-46c1-999e-635315c47142@108.165.57.94:50168?type=http&path=%252FABCDE#🇺🇸 United States (GLOBAL) 696.1386258995653 436
+vmess://5707fba8-86ec-49b3-a2b2-18c4a0e56147@108.165.57.94:59601?type=http&path=%252FABCDE#🇺🇸 United States (GLOBAL) 694.2042781194746 437
+vmess://1d7d5f2d-bbef-4e7b-b00c-4f6f717031ee@108.165.57.94:52056?type=http&path=%252FABCDE#🇺🇸 United States (GLOBAL) 693.8650875966222 436
+vmess://d38b7c52-396b-4ada-8b7c-673e897ca97f@108.165.57.94:57465?type=http&path=%252FABCDE#🇺🇸 United States (GLOBAL) 691.3122881588008 433
+vmess://cc8db735-89a1-4150-9696-d1ea25d8628b@108.165.57.94:57554?type=http&path=%252FABCDE#🇺🇸 United States (GLOBAL) 689.6109918727742 425
+vless://b341c4f6-d1e1-498c-a814-92d739c80bd2@50.7.176.65:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#🇺🇸 United States (FDCservers.net) 671.043689411064 297
+vless://34d9b8a7-cb23-4f56-840f-c84f908ddaa9@187.55.160.9:443?type=grpc&security=tls&sni=alder-fen.cdn.cachefleet.com&fp=qq&serviceName=lqf494l6wg00q71y#🇧🇷 Brazil (Unknown) 639.922492951033 149
+vless://eb49d7c0-b97f-470a-86eb-323587467980@109.66.98.237:25336/?type=grpc&encryption=none&flow=&serviceName=assets&sni=cdn-us.floweb.club&fp=firefox&security=reality&pbk=thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0&sid=d5f229ca5b84385c#🇮🇱 Israel (Bezeq) 613.6852471381193 329
+vmess://0df5c591-1262-4532-bc6d-cc3061345a1e@108.165.57.94:58609?type=http&path=%252FABCDE#🇺🇸 United States (GLOBAL) 557.9989227238027 431
+trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.9.62.42:8443?security=tls&sni=likejennie.pages.dev&fp=firefox&type=ws&host=likejennie.pages.dev&path=%2F#🇸🇬 Singapore (SpeedyPage) 531.232724834384 373
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@52.85.154.119:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&type=ws#🇺🇸 United States (Amazon.com) 322.81019754586106 620
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@103.137.212.6:80?&security=false&fp=chrome&type=ws&headerType=none&host=103.137.212.6&path=%2Fplatform102#🇯🇵 Japan (rainbow) 294.6387378115447 629
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@13.227.65.57:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#🇺🇸 United States (Unknown) 279.6677947438145 910
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@13.227.65.121:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=d18hybc8il36ui.cloudfront.net&type=ws#🇺🇸 United States (Unknown) 279.6306137162007 879
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@13.227.65.73:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=d18hybc8il36ui.cloudfront.net&type=ws#🇺🇸 United States (Unknown) 274.8787659401436 902
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@99.86.77.14:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=d18hybc8il36ui.cloudfront.net&type=ws#🇺🇸 United States (Unknown) 266.9525204108476 1494
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@99.86.77.16:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#🇺🇸 United States (Unknown) 263.0233618314557 878
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@99.86.77.80:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=d18hybc8il36ui.cloudfront.net&type=ws#🇺🇸 United States (Unknown) 262.7222728249358 849
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@99.86.77.60:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=d18hybc8il36ui.cloudfront.net&type=ws#🇺🇸 United States (Unknown) 229.54800144011404 857
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.32.47:8080?host=free.nadun.store&path=%2F&security=none&type=ws#❓ Undefined (geoip miss) 222.98036886505002 804
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@13.227.65.33:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=d18hybc8il36ui.cloudfront.net&type=ws#🇺🇸 United States (Unknown) 216.01104852432076 819
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?security=tls&sni=144.48.80.235&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇯🇵 Japan (Catixs) 204.84626823249909 5008
+vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@104.21.0.1:80?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=none#❓ Undefined (geoip miss) 178.02490424296298 5003
+vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@104.16.0.1:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 168.93923687535013 2201
+vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@172.66.203.67:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 170.92891737318223 6554
+vmess://60441548-b68e-43b2-8191-e3b884be4b3c@172.64.155.209:8443?type=ws&host=v2ray1.dozapp.xyz&path=%252FlMnsZUN4%252F&sni=v2ray1.dozapp.xyz&security=tls#❓ Undefined (geoip miss) 147.38324160696837 2149
+vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&path=%252F%25252Fworryfree&host=sg-vless-ws.bypass.id#❓ Undefined (geoip miss) 57.34708477591955 536
+vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@104.24.0.1:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls&fp=chrome#❓ Undefined (geoip miss) 48.22308327199611 8739
+vless://737c406f-15f4-452d-9929-76aabe2ff69c@82.24.145.162:443?flow=xtls-rprx-vision&fp=firefox&pbk=OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk&security=reality&sid=9efb5271d6c5a1c1&sni=3f5607t.nl20.safetunn.shop&type=tcp#🇭🇰 Hong Kong (ASLINE) 0.0 153
+vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@188.114.99.137:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls&fp=chrome#❓ Undefined (geoip miss) 0.0 575
+vmess://eaaef743-5189-4ccb-bbe4-912a35cc5669@27.42.148.3:22222#🇨🇳 China (China) 0.0 835
+vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@172.67.190.164:443?type=ws&host=guanwang.awsno.com&path=%252Fhls%252Fcctv5phd.m3u8&sni=guanwang.awsno.com&security=tls&fp=chrome#❓ Undefined (geoip miss) 0.0 854
+vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@172.66.0.1:443?type=ws&host=vmess.lbw666.dpdns.org&path=%252Fws&sni=vmess.lbw666.dpdns.org&security=tls#❓ Undefined (geoip miss) 0.0 8272
