@@ -211,555 +211,150 @@
             "tag": "select",
             "outbounds": [
                 "auto",
-                "p0_Brazil (Unknown) 1986.3138690952612 143",
-                "p1_ndefined (geoip miss) 682.2661407218758 3491",
-                "p2_United States (Unknown) 607.9648792859654 279",
-                "p3_Brazil (Unknown) 604.6846909429833 146",
-                "p4_Israel (Bezeq) 364.9446499085989 588",
-                "p5_ndefined (geoip miss) 367.0630046471621 3823",
-                "p6_United States (Amazon.com) 320.9710791260513 534",
-                "p7_China (China) 292.5987088472717 770",
-                "p8_Japan (rainbow) 270.123994760215 625",
-                "p9_Malaysia (Alibaba) 267.8704168394792 479",
-                "p10_United States (Amazon.com) 237.77739584300522 1040",
-                "p11_Israel (Bezeq) 232.89458274840237 1680",
-                "p12_ndefined (geoip miss) 233.89307238190773 3495",
-                "p13_ndefined (geoip miss) 223.12118330616642 823",
-                "p14_Japan (Catixs) 202.75090660017295 1138",
-                "p15_ndefined (geoip miss) 200.6099751869341 645",
-                "p16_Singapore (Constant) 185.5771265700258 154",
-                "p17_ndefined (geoip miss) 187.96887592740802 3090",
-                "p18_ndefined (geoip miss) 174.85573008667552 1545",
-                "p19_Israel (Bezeq) 156.64756775359507 2249",
-                "p20_ndefined (geoip miss) 148.84986304989465 4751",
-                "p21_ndefined (geoip miss) 128.2422302477125 1759",
-                "p22_ndefined (geoip miss) 128.20322144365386 4832",
-                "p23_ndefined (geoip miss) 128.97708531655988 7506",
-                "p24_ndefined (geoip miss) 120.00112172042353 760",
-                "p25_ndefined (geoip miss) 126.82796692345454 8176",
-                "p26_ndefined (geoip miss) 116.42669320567158 4978",
-                "p27_Israel (Bezeq) 102.91435274305267 1861",
-                "p28_ndefined (geoip miss) 101.18251642361454 8722",
-                "p29_ndefined (geoip miss) 93.33959448564507 6182",
-                "p30_ndefined (geoip miss) 80.61633840364657 7309",
-                "p31_ndefined (geoip miss) 78.0922903518777 4823",
-                "p32_ndefined (geoip miss) 74.45291165708659 4267",
-                "p33_ndefined (geoip miss) 73.04114192462902 4972",
-                "p34_Israel (Bezeq) 60.132897371758034 309",
-                "p35_ndefined (geoip miss) 62.88732849180379 6787",
-                "p36_ndefined (geoip miss) 57.229990169168005 7207",
-                "p37_ndefined (geoip miss) 38.313735307976934 3891",
-                "p38_Singapore (Viewqwest) 33.75515169202893 3331",
-                "p39_ndefined (geoip miss) 31.66247951556429 7471",
-                "p40_United States (Amazon.com) 0.0 149",
-                "p41_Germany (Deutsche) 0.0 467",
-                "p42_ndefined (geoip miss) 0.0 496",
-                "p43_ndefined (geoip miss) 0.0 1090",
-                "p44_ndefined (geoip miss) 0.0 2949",
-                "p45_ndefined (geoip miss) 0.0 4026",
-                "p46_ndefined (geoip miss) 0.0 4402",
-                "p47_ndefined (geoip miss) 0.0 6110"
+                "p0_Japan (Unknown) 1725.5578032618112 141",
+                "p1_Brazil (Unknown) 949.4484516477225 143",
+                "p2_United States (Unknown) 871.7432144990889 592",
+                "p3_ndefined (geoip miss) 567.2549922366339 8831",
+                "p4_United States (MIFFLIN) 558.0394916113519 411",
+                "p5_ndefined (geoip miss) 551.1549206540803 579",
+                "p6_Brazil (Unknown) 446.0953992109936 455",
+                "p7_Singapore (Viewqwest) 431.9117235102837 1069",
+                "p8_ndefined (geoip miss) 383.03803176482165 2017",
+                "p9_ndefined (geoip miss) 372.05553357418836 683",
+                "p10_Malaysia (Alibaba) 325.9641976143349 454",
+                "p11_Israel (Bezeq) 327.32725026389454 2923",
+                "p12_Japan (rainbow) 278.6697134848166 630",
+                "p13_United States (Amazon.com) 271.6798446328942 731",
+                "p14_ndefined (geoip miss) 250.69631968265077 6725",
+                "p15_United States (Amazon.com) 224.48128355305096 2393",
+                "p16_United States (Amazon.com) 212.01336138153349 880",
+                "p17_Japan (Catixs) 211.35482977461155 5657",
+                "p18_Israel (Bezeq) 178.74539418892596 1272",
+                "p19_ndefined (geoip miss) 177.05778528914965 8204",
+                "p20_ndefined (geoip miss) 172.1550460605388 5496",
+                "p21_ndefined (geoip miss) 160.6933031976533 8603",
+                "p22_ndefined (geoip miss) 157.57163508056382 5772",
+                "p23_ndefined (geoip miss) 151.71160167895155 5934",
+                "p24_ndefined (geoip miss) 147.48036620831988 2848",
+                "p25_ndefined (geoip miss) 140.1758027921335 3234",
+                "p26_ndefined (geoip miss) 142.72681701450523 6376",
+                "p27_ndefined (geoip miss) 132.26505055713432 5566",
+                "p28_Germany (NetCrafters) 127.99717766309311 1910",
+                "p29_ndefined (geoip miss) 123.2910165111781 5927",
+                "p30_ndefined (geoip miss) 119.60373106131797 2970",
+                "p31_Israel (Bezeq) 120.65225463852673 5069",
+                "p32_ndefined (geoip miss) 122.27761448917134 6735",
+                "p33_Germany (Hetzner) 116.84577634095184 2420",
+                "p34_ndefined (geoip miss) 109.40971597518201 5215",
+                "p35_United States (Amazon.com) 98.92029373807425 3897",
+                "p36_Germany (NetCrafters) 80.38137343674457 1433",
+                "p37_ndefined (geoip miss) 64.80647876253883 5666",
+                "p38_ndefined (geoip miss) 57.47541342823428 559",
+                "p39_ndefined (geoip miss) 56.2172978195793 560",
+                "p40_ndefined (geoip miss) 59.91172487715298 7227",
+                "p41_United States (IPXO) 0.0 531",
+                "p42_United Kingdom (Unknown) 0.0 962",
+                "p43_ndefined (geoip miss) 0.0 1136",
+                "p44_ndefined (geoip miss) 0.0 1475",
+                "p45_ndefined (geoip miss) 0.0 4085",
+                "p46_ndefined (geoip miss) 0.0 4919",
+                "p47_ndefined (geoip miss) 0.0 5210",
+                "p48_ndefined (geoip miss) 0.0 6640",
+                "p49_ndefined (geoip miss) 0.0 7813"
             ]
         },
         {
             "type": "urltest",
             "tag": "auto",
             "outbounds": [
-                "p0_Brazil (Unknown) 1986.3138690952612 143",
-                "p1_ndefined (geoip miss) 682.2661407218758 3491",
-                "p2_United States (Unknown) 607.9648792859654 279",
-                "p3_Brazil (Unknown) 604.6846909429833 146",
-                "p4_Israel (Bezeq) 364.9446499085989 588",
-                "p5_ndefined (geoip miss) 367.0630046471621 3823",
-                "p6_United States (Amazon.com) 320.9710791260513 534",
-                "p7_China (China) 292.5987088472717 770",
-                "p8_Japan (rainbow) 270.123994760215 625",
-                "p9_Malaysia (Alibaba) 267.8704168394792 479",
-                "p10_United States (Amazon.com) 237.77739584300522 1040",
-                "p11_Israel (Bezeq) 232.89458274840237 1680",
-                "p12_ndefined (geoip miss) 233.89307238190773 3495",
-                "p13_ndefined (geoip miss) 223.12118330616642 823",
-                "p14_Japan (Catixs) 202.75090660017295 1138",
-                "p15_ndefined (geoip miss) 200.6099751869341 645",
-                "p16_Singapore (Constant) 185.5771265700258 154",
-                "p17_ndefined (geoip miss) 187.96887592740802 3090",
-                "p18_ndefined (geoip miss) 174.85573008667552 1545",
-                "p19_Israel (Bezeq) 156.64756775359507 2249",
-                "p20_ndefined (geoip miss) 148.84986304989465 4751",
-                "p21_ndefined (geoip miss) 128.2422302477125 1759",
-                "p22_ndefined (geoip miss) 128.20322144365386 4832",
-                "p23_ndefined (geoip miss) 128.97708531655988 7506",
-                "p24_ndefined (geoip miss) 120.00112172042353 760",
-                "p25_ndefined (geoip miss) 126.82796692345454 8176",
-                "p26_ndefined (geoip miss) 116.42669320567158 4978",
-                "p27_Israel (Bezeq) 102.91435274305267 1861",
-                "p28_ndefined (geoip miss) 101.18251642361454 8722",
-                "p29_ndefined (geoip miss) 93.33959448564507 6182",
-                "p30_ndefined (geoip miss) 80.61633840364657 7309",
-                "p31_ndefined (geoip miss) 78.0922903518777 4823",
-                "p32_ndefined (geoip miss) 74.45291165708659 4267",
-                "p33_ndefined (geoip miss) 73.04114192462902 4972",
-                "p34_Israel (Bezeq) 60.132897371758034 309",
-                "p35_ndefined (geoip miss) 62.88732849180379 6787",
-                "p36_ndefined (geoip miss) 57.229990169168005 7207",
-                "p37_ndefined (geoip miss) 38.313735307976934 3891",
-                "p38_Singapore (Viewqwest) 33.75515169202893 3331",
-                "p39_ndefined (geoip miss) 31.66247951556429 7471",
-                "p40_United States (Amazon.com) 0.0 149",
-                "p41_Germany (Deutsche) 0.0 467",
-                "p42_ndefined (geoip miss) 0.0 496",
-                "p43_ndefined (geoip miss) 0.0 1090",
-                "p44_ndefined (geoip miss) 0.0 2949",
-                "p45_ndefined (geoip miss) 0.0 4026",
-                "p46_ndefined (geoip miss) 0.0 4402",
-                "p47_ndefined (geoip miss) 0.0 6110"
+                "p0_Japan (Unknown) 1725.5578032618112 141",
+                "p1_Brazil (Unknown) 949.4484516477225 143",
+                "p2_United States (Unknown) 871.7432144990889 592",
+                "p3_ndefined (geoip miss) 567.2549922366339 8831",
+                "p4_United States (MIFFLIN) 558.0394916113519 411",
+                "p5_ndefined (geoip miss) 551.1549206540803 579",
+                "p6_Brazil (Unknown) 446.0953992109936 455",
+                "p7_Singapore (Viewqwest) 431.9117235102837 1069",
+                "p8_ndefined (geoip miss) 383.03803176482165 2017",
+                "p9_ndefined (geoip miss) 372.05553357418836 683",
+                "p10_Malaysia (Alibaba) 325.9641976143349 454",
+                "p11_Israel (Bezeq) 327.32725026389454 2923",
+                "p12_Japan (rainbow) 278.6697134848166 630",
+                "p13_United States (Amazon.com) 271.6798446328942 731",
+                "p14_ndefined (geoip miss) 250.69631968265077 6725",
+                "p15_United States (Amazon.com) 224.48128355305096 2393",
+                "p16_United States (Amazon.com) 212.01336138153349 880",
+                "p17_Japan (Catixs) 211.35482977461155 5657",
+                "p18_Israel (Bezeq) 178.74539418892596 1272",
+                "p19_ndefined (geoip miss) 177.05778528914965 8204",
+                "p20_ndefined (geoip miss) 172.1550460605388 5496",
+                "p21_ndefined (geoip miss) 160.6933031976533 8603",
+                "p22_ndefined (geoip miss) 157.57163508056382 5772",
+                "p23_ndefined (geoip miss) 151.71160167895155 5934",
+                "p24_ndefined (geoip miss) 147.48036620831988 2848",
+                "p25_ndefined (geoip miss) 140.1758027921335 3234",
+                "p26_ndefined (geoip miss) 142.72681701450523 6376",
+                "p27_ndefined (geoip miss) 132.26505055713432 5566",
+                "p28_Germany (NetCrafters) 127.99717766309311 1910",
+                "p29_ndefined (geoip miss) 123.2910165111781 5927",
+                "p30_ndefined (geoip miss) 119.60373106131797 2970",
+                "p31_Israel (Bezeq) 120.65225463852673 5069",
+                "p32_ndefined (geoip miss) 122.27761448917134 6735",
+                "p33_Germany (Hetzner) 116.84577634095184 2420",
+                "p34_ndefined (geoip miss) 109.40971597518201 5215",
+                "p35_United States (Amazon.com) 98.92029373807425 3897",
+                "p36_Germany (NetCrafters) 80.38137343674457 1433",
+                "p37_ndefined (geoip miss) 64.80647876253883 5666",
+                "p38_ndefined (geoip miss) 57.47541342823428 559",
+                "p39_ndefined (geoip miss) 56.2172978195793 560",
+                "p40_ndefined (geoip miss) 59.91172487715298 7227",
+                "p41_United States (IPXO) 0.0 531",
+                "p42_United Kingdom (Unknown) 0.0 962",
+                "p43_ndefined (geoip miss) 0.0 1136",
+                "p44_ndefined (geoip miss) 0.0 1475",
+                "p45_ndefined (geoip miss) 0.0 4085",
+                "p46_ndefined (geoip miss) 0.0 4919",
+                "p47_ndefined (geoip miss) 0.0 5210",
+                "p48_ndefined (geoip miss) 0.0 6640",
+                "p49_ndefined (geoip miss) 0.0 7813"
             ]
         },
         {
             "type": "vless",
-            "tag": "p0_Brazil (Unknown) 1986.3138690952612 143",
-            "server": "187.55.160.223",
-            "server_port": 443,
-            "uuid": "fe734d4f-dd4a-46d9-bdc8-ab866d5f3936",
-            "tls": {
-                "enabled": true,
-                "server_name": "thistle-reach.cdn.cachefleet.com",
-                "insecure": false
-            },
+            "tag": "p0_Japan (Unknown) 1725.5578032618112 141",
+            "server": "160.21.150.180",
+            "server_port": 2083,
+            "uuid": "e3a869b9-b2cd-4070-a209-0e7ada53de9c",
             "transport": {
                 "type": "grpc",
-                "service_name": "67h2o3erm0t9imsj"
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p1_ndefined (geoip miss) 682.2661407218758 3491",
-            "server": "188.114.99.137",
-            "server_port": 80,
-            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-            "security": "auto",
-            "alter_id": 0,
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": "vmess.lbw666.dpdns.org"
-                }
-            }
-        },
-        {
-            "type": "hysteria2",
-            "tag": "p2_United States (Unknown) 607.9648792859654 279",
-            "server": "48.102.166.185",
-            "server_port": 443,
-            "password": "aa1277571258a76e3274aa6bb30e38aa",
-            "tls": {
-                "enabled": true,
-                "server_name": "48.102.166.185",
-                "insecure": false
-            },
-            "obfs": {
-                "type": "salamander",
-                "password": "da46afcd70aee39439c6bfdafa387235"
+                "service_name": "service-26a089e89452"
             }
         },
         {
             "type": "vless",
-            "tag": "p3_Brazil (Unknown) 604.6846909429833 146",
-            "server": "187.55.160.9",
-            "server_port": 443,
-            "uuid": "d2ef6158-cbfc-4821-aac7-c162b536077a",
-            "tls": {
-                "enabled": true,
-                "server_name": "alder-fen.cdn.cachefleet.com",
-                "insecure": false
-            },
+            "tag": "p1_Brazil (Unknown) 949.4484516477225 143",
+            "server": "189.31.10.196",
+            "server_port": 2083,
+            "uuid": "f49f19c4-2c6c-42c7-8e28-89110daf3198",
             "transport": {
                 "type": "grpc",
-                "service_name": "lqf494l6wg00q71y"
+                "service_name": "service-b8141146c0a9"
             }
         },
         {
             "type": "vless",
-            "tag": "p4_Israel (Bezeq) 364.9446499085989 588",
-            "server": "79.182.72.72",
-            "server_port": 443,
-            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-            "tls": {
-                "enabled": true,
-                "server_name": "05e8cdt.us17.tidalnest.shop",
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk",
-                    "short_id": "3dcc6404ece5a71c"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p5_ndefined (geoip miss) 367.0630046471621 3823",
-            "server": "104.26.0.1",
-            "server_port": 443,
-            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "vmess.lbw666.dpdns.org",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": "vmess.lbw666.dpdns.org"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "p6_United States (Amazon.com) 320.9710791260513 534",
-            "server": "18.66.112.58",
-            "server_port": 80,
-            "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
-            "transport": {
-                "type": "ws",
-                "path": "/put",
-                "headers": {
-                    "Host": "ds6fb3q8fg3nh.cloudfront.net"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p7_China (China) 292.5987088472717 770",
-            "server": "27.42.148.3",
-            "server_port": 22222,
-            "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
-            "security": "auto",
-            "alter_id": 0
-        },
-        {
-            "type": "vless",
-            "tag": "p8_Japan (rainbow) 270.123994760215 625",
-            "server": "103.137.212.6",
-            "server_port": 80,
-            "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-            "transport": {
-                "type": "ws",
-                "path": "/platform102",
-                "headers": {
-                    "Host": "103.137.212.6"
-                }
-            }
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "p9_Malaysia (Alibaba) 267.8704168394792 479",
-            "server": "47.250.231.20",
-            "server_port": 443,
-            "method": "aes-256-cfb",
-            "password": "amazonskr05"
-        },
-        {
-            "type": "vless",
-            "tag": "p10_United States (Amazon.com) 237.77739584300522 1040",
-            "server": "65.9.9.65",
-            "server_port": 80,
-            "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
-            "transport": {
-                "type": "ws",
-                "path": "/ggf",
-                "headers": {
-                    "Host": "dz1wsoabehhmc.cloudfront.net"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "p11_Israel (Bezeq) 232.89458274840237 1680",
-            "server": "79.182.72.77",
-            "server_port": 443,
-            "uuid": "63752397-93b6-4508-960e-d02af372e220",
-            "tls": {
-                "enabled": true,
-                "server_name": "4d4f0et.ee5.tidalnest.shop",
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-                    "short_id": "e8295d03424ff37a"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p12_ndefined (geoip miss) 233.89307238190773 3495",
-            "server": "188.114.99.137",
-            "server_port": 443,
-            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "vmess.lbw666.dpdns.org",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": "vmess.lbw666.dpdns.org"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "p13_ndefined (geoip miss) 223.12118330616642 823",
-            "server": "172.64.155.209",
-            "server_port": 8080,
-            "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "free.nadun.store"
-                }
-            }
-        },
-        {
-            "type": "trojan",
-            "tag": "p14_Japan (Catixs) 202.75090660017295 1138",
-            "server": "144.48.80.235",
-            "server_port": 20003,
-            "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-            "tls": {
-                "enabled": true,
-                "server_name": "",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "p15_ndefined (geoip miss) 200.6099751869341 645",
-            "server": "104.17.3.81",
-            "server_port": 80,
-            "uuid": "fdd8f4d0-4500-11ef-8227-1577c1651679",
-            "transport": {
-                "type": "ws",
-                "path": "/worryfree",
-                "headers": {
-                    "Host": "sg-vless-ws.bypass.id"
-                }
-            }
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "p16_Singapore (Constant) 185.5771265700258 154",
-            "server": "104.224.80.123",
-            "server_port": 48048,
-            "method": "chacha20-ietf-poly1305",
-            "password": "wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj"
-        },
-        {
-            "type": "vmess",
-            "tag": "p17_ndefined (geoip miss) 187.96887592740802 3090",
-            "server": "104.21.80.180",
-            "server_port": 443,
-            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "vmess.lbw666.dpdns.org",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": "vmess.lbw666.dpdns.org"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p18_ndefined (geoip miss) 174.85573008667552 1545",
-            "server": "162.159.140.245",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "p19_Israel (Bezeq) 156.64756775359507 2249",
-            "server": "109.66.98.63",
-            "server_port": 443,
-            "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-            "tls": {
-                "enabled": true,
-                "server_name": "c624e4g.de22.hopnode.icu",
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg",
-                    "short_id": "c65dcdc7948e0259"
-                }
-            },
+            "tag": "p2_United States (Unknown) 871.7432144990889 592",
+            "server": "179.69.116.216",
+            "server_port": 2083,
+            "uuid": "f49f19c4-2c6c-42c7-8e28-89110daf3198",
             "transport": {
                 "type": "grpc",
-                "service_name": "475640fa45ba"
+                "service_name": "service-b8141146c0a9"
             }
         },
         {
             "type": "vmess",
-            "tag": "p20_ndefined (geoip miss) 148.84986304989465 4751",
-            "server": "104.19.250.20",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p21_ndefined (geoip miss) 128.2422302477125 1759",
-            "server": "188.114.96.3",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p22_ndefined (geoip miss) 128.20322144365386 4832",
-            "server": "104.21.7.133",
-            "server_port": 443,
-            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "vmess.lbw666.dpdns.org",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": "vmess.lbw666.dpdns.org"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p23_ndefined (geoip miss) 128.97708531655988 7506",
-            "server": "172.67.156.116",
-            "server_port": 443,
-            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "vmess.lbw666.dpdns.org",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": "vmess.lbw666.dpdns.org"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "p24_ndefined (geoip miss) 120.00112172042353 760",
-            "server": "104.18.32.47",
-            "server_port": 8080,
-            "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "free.nadun.store"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p25_ndefined (geoip miss) 126.82796692345454 8176",
-            "server": "104.18.37.116",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p26_ndefined (geoip miss) 116.42669320567158 4978",
+            "tag": "p3_ndefined (geoip miss) 567.2549922366339 8831",
             "server": "104.24.0.1",
             "server_port": 443,
             "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
@@ -783,28 +378,252 @@
             }
         },
         {
+            "type": "shadowsocks",
+            "tag": "p4_United States (MIFFLIN) 558.0394916113519 411",
+            "server": "76.9.109.72",
+            "server_port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+        },
+        {
+            "type": "vmess",
+            "tag": "p5_ndefined (geoip miss) 551.1549206540803 579",
+            "server": "104.16.79.73",
+            "server_port": 80,
+            "uuid": "d94c0c3e-94cc-4177-ae6d-9a2ead84cd97",
+            "security": "auto",
+            "alter_id": 0,
+            "transport": {
+                "type": "ws",
+                "path": "/d3d3LmlyYW5ob3N0LmNvbQ==",
+                "headers": {
+                    "Host": "https.http.www.net.com.ramseyv2.ir."
+                }
+            }
+        },
+        {
             "type": "vless",
-            "tag": "p27_Israel (Bezeq) 102.91435274305267 1861",
-            "server": "79.182.72.77",
+            "tag": "p6_Brazil (Unknown) 446.0953992109936 455",
+            "server": "200.138.37.191",
+            "server_port": 2083,
+            "uuid": "730eb8ee-703a-4796-9794-fab68c82381e",
+            "transport": {
+                "type": "grpc",
+                "service_name": "service-a109ab3baa4b"
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p7_Singapore (Viewqwest) 431.9117235102837 1069",
+            "server": "195.133.135.238",
+            "server_port": 10086,
+            "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
+            "security": "auto",
+            "alter_id": 0
+        },
+        {
+            "type": "vmess",
+            "tag": "p8_ndefined (geoip miss) 383.03803176482165 2017",
+            "server": "104.18.37.116",
+            "server_port": 80,
+            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+            "security": "auto",
+            "alter_id": 0,
+            "transport": {
+                "type": "ws",
+                "path": "/ws",
+                "headers": {
+                    "Host": "vmess.lbw666.dpdns.org"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p9_ndefined (geoip miss) 372.05553357418836 683",
+            "server": "104.18.32.47",
+            "server_port": 8080,
+            "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "free.nadun.store"
+                }
+            }
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "p10_Malaysia (Alibaba) 325.9641976143349 454",
+            "server": "47.81.145.236",
             "server_port": 443,
-            "uuid": "63752397-93b6-4508-960e-d02af372e220",
+            "method": "aes-256-cfb",
+            "password": "amazonskr05"
+        },
+        {
+            "type": "vless",
+            "tag": "p11_Israel (Bezeq) 327.32725026389454 2923",
+            "server": "109.66.98.63",
+            "server_port": 443,
+            "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
             "tls": {
                 "enabled": true,
-                "server_name": "4d4f0et.ee5.tidalnest.shop",
+                "server_name": "c624e4g.de22.hopnode.icu",
                 "utls": {
                     "enabled": true,
                     "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-                    "short_id": "e8295d03424ff37a"
+                    "public_key": "qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg",
+                    "short_id": "c65dcdc7948e0259"
+                }
+            },
+            "transport": {
+                "type": "grpc",
+                "service_name": "475640fa45ba"
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p12_Japan (rainbow) 278.6697134848166 630",
+            "server": "103.137.212.6",
+            "server_port": 80,
+            "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
+            "transport": {
+                "type": "ws",
+                "path": "/platform102",
+                "headers": {
+                    "Host": "103.137.212.6"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p13_United States (Amazon.com) 271.6798446328942 731",
+            "server": "65.9.9.65",
+            "server_port": 80,
+            "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
+            "transport": {
+                "type": "ws",
+                "path": "/ggf",
+                "headers": {
+                    "Host": "dz1wsoabehhmc.cloudfront.net"
                 }
             }
         },
         {
             "type": "vmess",
-            "tag": "p28_ndefined (geoip miss) 101.18251642361454 8722",
+            "tag": "p14_ndefined (geoip miss) 250.69631968265077 6725",
+            "server": "172.66.203.67",
+            "server_port": 443,
+            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "vmess.lbw666.dpdns.org",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/ws",
+                "headers": {
+                    "Host": "vmess.lbw666.dpdns.org"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p15_United States (Amazon.com) 224.48128355305096 2393",
+            "server": "18.66.112.58",
+            "server_port": 80,
+            "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+            "transport": {
+                "type": "ws",
+                "path": "/put",
+                "headers": {
+                    "Host": "ds6fb3q8fg3nh.cloudfront.net"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p16_United States (Amazon.com) 212.01336138153349 880",
+            "server": "3.171.139.101",
+            "server_port": 80,
+            "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+            "transport": {
+                "type": "ws",
+                "path": "/yay",
+                "headers": {
+                    "Host": "d37bawnvqx75hf.cloudfront.net"
+                }
+            }
+        },
+        {
+            "type": "trojan",
+            "tag": "p17_Japan (Catixs) 211.35482977461155 5657",
+            "server": "144.48.80.235",
+            "server_port": 20003,
+            "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+            "tls": {
+                "enabled": true,
+                "server_name": "",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p18_Israel (Bezeq) 178.74539418892596 1272",
+            "server": "79.182.72.75",
+            "server_port": 443,
+            "uuid": "2fd63417-41cd-49a4-837f-19b897ac218f",
+            "tls": {
+                "enabled": true,
+                "server_name": "5f3c83g.pl14.hopnode.icu",
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI",
+                    "short_id": "b1f3c52ec06c575a"
+                }
+            },
+            "transport": {
+                "type": "grpc",
+                "service_name": "a3f57891e6a5"
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p19_ndefined (geoip miss) 177.05778528914965 8204",
+            "server": "172.64.229.21",
+            "server_port": 443,
+            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "vmess.lbw666.dpdns.org",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/ws",
+                "headers": {
+                    "Host": "vmess.lbw666.dpdns.org"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p20_ndefined (geoip miss) 172.1550460605388 5496",
             "server": "104.17.136.198",
             "server_port": 443,
             "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
@@ -825,8 +644,8 @@
         },
         {
             "type": "vmess",
-            "tag": "p29_ndefined (geoip miss) 93.33959448564507 6182",
-            "server": "188.114.96.3",
+            "tag": "p21_ndefined (geoip miss) 160.6933031976533 8603",
+            "server": "104.16.0.1",
             "server_port": 443,
             "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
             "security": "auto",
@@ -846,128 +665,7 @@
         },
         {
             "type": "vmess",
-            "tag": "p30_ndefined (geoip miss) 80.61633840364657 7309",
-            "server": "104.18.32.47",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p31_ndefined (geoip miss) 78.0922903518777 4823",
-            "server": "172.64.155.209",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p32_ndefined (geoip miss) 74.45291165708659 4267",
-            "server": "188.114.97.3",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p33_ndefined (geoip miss) 73.04114192462902 4972",
-            "server": "104.21.7.133",
-            "server_port": 80,
-            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-            "security": "auto",
-            "alter_id": 0,
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": "vmess.lbw666.dpdns.org"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "p34_Israel (Bezeq) 60.132897371758034 309",
-            "server": "79.182.72.185",
-            "server_port": 443,
-            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "652fcat.de1.safetunn.shop",
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ",
-                    "short_id": "f554254b25bde41e"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p35_ndefined (geoip miss) 62.88732849180379 6787",
-            "server": "104.21.0.1",
-            "server_port": 8443,
-            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-            "security": "auto",
-            "alter_id": 0,
-            "tls": {
-                "enabled": true,
-                "server_name": "v2ray1.dozapp.xyz",
-                "insecure": false
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/lMnsZUN4/",
-                "headers": {
-                    "Host": "v2ray1.dozapp.xyz"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "p36_ndefined (geoip miss) 57.229990169168005 7207",
+            "tag": "p22_ndefined (geoip miss) 157.57163508056382 5772",
             "server": "104.27.0.1",
             "server_port": 443,
             "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
@@ -988,7 +686,74 @@
         },
         {
             "type": "vmess",
-            "tag": "p37_ndefined (geoip miss) 38.313735307976934 3891",
+            "tag": "p23_ndefined (geoip miss) 151.71160167895155 5934",
+            "server": "104.27.0.1",
+            "server_port": 8443,
+            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "v2ray1.dozapp.xyz",
+                "insecure": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/lMnsZUN4/",
+                "headers": {
+                    "Host": "v2ray1.dozapp.xyz"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p24_ndefined (geoip miss) 147.48036620831988 2848",
+            "server": "104.18.37.116",
+            "server_port": 8443,
+            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "v2ray1.dozapp.xyz",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/lMnsZUN4/",
+                "headers": {
+                    "Host": "v2ray1.dozapp.xyz"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p25_ndefined (geoip miss) 140.1758027921335 3234",
+            "server": "172.64.155.209",
+            "server_port": 8443,
+            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "v2ray1.dozapp.xyz",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/lMnsZUN4/",
+                "headers": {
+                    "Host": "v2ray1.dozapp.xyz"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p26_ndefined (geoip miss) 142.72681701450523 6376",
             "server": "104.18.19.2",
             "server_port": 8443,
             "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
@@ -1009,17 +774,95 @@
         },
         {
             "type": "vmess",
-            "tag": "p38_Singapore (Viewqwest) 33.75515169202893 3331",
-            "server": "195.133.135.238",
-            "server_port": 10086,
-            "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
+            "tag": "p27_ndefined (geoip miss) 132.26505055713432 5566",
+            "server": "104.21.0.1",
+            "server_port": 80,
+            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
             "security": "auto",
-            "alter_id": 0
+            "alter_id": 0,
+            "transport": {
+                "type": "ws",
+                "path": "/ws",
+                "headers": {
+                    "Host": "vmess.lbw666.dpdns.org"
+                }
+            }
         },
         {
             "type": "vmess",
-            "tag": "p39_ndefined (geoip miss) 31.66247951556429 7471",
-            "server": "172.67.161.144",
+            "tag": "p28_Germany (NetCrafters) 127.99717766309311 1910",
+            "server": "62.60.217.179",
+            "server_port": 7777,
+            "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+            "security": "auto",
+            "alter_id": 0,
+            "transport": {
+                "type": "ws",
+                "path": "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY"
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p29_ndefined (geoip miss) 123.2910165111781 5927",
+            "server": "104.19.250.20",
+            "server_port": 8443,
+            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "v2ray1.dozapp.xyz",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/lMnsZUN4/",
+                "headers": {
+                    "Host": "v2ray1.dozapp.xyz"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p30_ndefined (geoip miss) 119.60373106131797 2970",
+            "server": "162.159.135.234",
+            "server_port": 80,
+            "uuid": "08d8a02f-115b-484b-8055-14983e4add13",
+            "security": "auto",
+            "alter_id": 0,
+            "transport": {
+                "type": "ws",
+                "path": "08d8a02f-115b-484b-8055-14983e4add13-vm",
+                "headers": {
+                    "Host": "cf5.634193.xyz"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p31_Israel (Bezeq) 120.65225463852673 5069",
+            "server": "109.66.98.63",
+            "server_port": 443,
+            "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "33999at.de22.hopnode.icu",
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
+                    "short_id": "217d9020b82aa769"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p32_ndefined (geoip miss) 122.27761448917134 6735",
+            "server": "188.114.96.3",
             "server_port": 8443,
             "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
             "security": "auto",
@@ -1039,44 +882,117 @@
         },
         {
             "type": "vless",
-            "tag": "p40_United States (Amazon.com) 0.0 149",
-            "server": "18.66.102.11",
+            "tag": "p33_Germany (Hetzner) 116.84577634095184 2420",
+            "server": "714b03401f10.salzivo.ir",
             "server_port": 443,
-            "uuid": "33bee56c-5708-417d-8f4a-2c132601a033",
+            "uuid": "7b7eb5c3-dc0c-48c4-ac34-1aabea0cbe30",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "d1qgbph83a8fw2.cloudfront.net",
-                "insecure": false,
+                "server_name": "blog.cloudflare.com",
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "d1qgbph83a8fw2.cloudfront.net"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg",
+                    "short_id": "3e591c3ffcaf1404"
                 }
             }
         },
         {
-            "type": "shadowsocks",
-            "tag": "p41_Germany (Deutsche) 0.0 467",
-            "server": "155.117.215.9",
-            "server_port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "type": "vmess",
+            "tag": "p34_ndefined (geoip miss) 109.40971597518201 5215",
+            "server": "104.18.32.47",
+            "server_port": 8443,
+            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "v2ray1.dozapp.xyz",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/lMnsZUN4/",
+                "headers": {
+                    "Host": "v2ray1.dozapp.xyz"
+                }
+            }
         },
         {
             "type": "vless",
-            "tag": "p42_ndefined (geoip miss) 0.0 496",
+            "tag": "p35_United States (Amazon.com) 98.92029373807425 3897",
+            "server": "3.171.139.101",
+            "server_port": 80,
+            "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+            "transport": {
+                "type": "ws",
+                "path": "/put",
+                "headers": {
+                    "Host": "ds6fb3q8fg3nh.cloudfront.net"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p36_Germany (NetCrafters) 80.38137343674457 1433",
+            "server": "62.60.217.179",
+            "server_port": 7777,
+            "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+            "security": "auto",
+            "alter_id": 0,
+            "transport": {
+                "type": "ws",
+                "path": "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY"
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p37_ndefined (geoip miss) 64.80647876253883 5666",
+            "server": "104.21.57.84",
+            "server_port": 8443,
+            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "v2ray1.dozapp.xyz",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/lMnsZUN4/",
+                "headers": {
+                    "Host": "v2ray1.dozapp.xyz"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p38_ndefined (geoip miss) 57.47541342823428 559",
             "server": "104.17.3.81",
             "server_port": 80,
             "uuid": "fdd8f4d0-4500-11ef-8227-1577c1651679",
             "transport": {
                 "type": "ws",
-                "path": "/%2Fworryfree",
+                "path": "/",
+                "headers": {
+                    "Host": "sg-vless-ws.bypass.id"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "p39_ndefined (geoip miss) 56.2172978195793 560",
+            "server": "104.17.3.81",
+            "server_port": 80,
+            "uuid": "fdd8f4d0-4500-11ef-8227-1577c1651679",
+            "transport": {
+                "type": "ws",
+                "path": "/worryfree",
                 "headers": {
                     "Host": "sg-vless-ws.bypass.id"
                 }
@@ -1084,7 +1000,57 @@
         },
         {
             "type": "vmess",
-            "tag": "p43_ndefined (geoip miss) 0.0 1090",
+            "tag": "p40_ndefined (geoip miss) 59.91172487715298 7227",
+            "server": "188.114.97.3",
+            "server_port": 8443,
+            "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "v2ray1.dozapp.xyz",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/lMnsZUN4/",
+                "headers": {
+                    "Host": "v2ray1.dozapp.xyz"
+                }
+            }
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "p41_United States (IPXO) 0.0 531",
+            "server": "207.210.103.18",
+            "server_port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+        },
+        {
+            "type": "vless",
+            "tag": "p42_United Kingdom (Unknown) 0.0 962",
+            "server": "82.47.47.15",
+            "server_port": 50175,
+            "uuid": "32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "api.adidas.com",
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U",
+                    "short_id": "39f91686f6377b"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p43_ndefined (geoip miss) 0.0 1136",
             "server": "188.114.99.137",
             "server_port": 443,
             "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -1109,7 +1075,7 @@
         },
         {
             "type": "vmess",
-            "tag": "p44_ndefined (geoip miss) 0.0 2949",
+            "tag": "p44_ndefined (geoip miss) 0.0 1475",
             "server": "172.67.190.164",
             "server_port": 443,
             "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -1134,7 +1100,7 @@
         },
         {
             "type": "vmess",
-            "tag": "p45_ndefined (geoip miss) 0.0 4026",
+            "tag": "p45_ndefined (geoip miss) 0.0 4085",
             "server": "172.64.147.239",
             "server_port": 8443,
             "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
@@ -1155,8 +1121,29 @@
         },
         {
             "type": "vmess",
-            "tag": "p46_ndefined (geoip miss) 0.0 4402",
-            "server": "104.16.0.1",
+            "tag": "p46_ndefined (geoip miss) 0.0 4919",
+            "server": "172.67.156.116",
+            "server_port": 443,
+            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "vmess.lbw666.dpdns.org",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/ws",
+                "headers": {
+                    "Host": "vmess.lbw666.dpdns.org"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p47_ndefined (geoip miss) 0.0 5210",
+            "server": "172.67.167.78",
             "server_port": 8443,
             "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
             "security": "auto",
@@ -1176,8 +1163,29 @@
         },
         {
             "type": "vmess",
-            "tag": "p47_ndefined (geoip miss) 0.0 6110",
-            "server": "104.21.91.53",
+            "tag": "p48_ndefined (geoip miss) 0.0 6640",
+            "server": "188.114.96.3",
+            "server_port": 443,
+            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+            "security": "auto",
+            "alter_id": 0,
+            "tls": {
+                "enabled": true,
+                "server_name": "vmess.lbw666.dpdns.org",
+                "insecure": false
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/ws",
+                "headers": {
+                    "Host": "vmess.lbw666.dpdns.org"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "p49_ndefined (geoip miss) 0.0 7813",
+            "server": "104.16.0.1",
             "server_port": 8443,
             "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
             "security": "auto",
